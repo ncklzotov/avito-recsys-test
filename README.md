@@ -10,8 +10,10 @@ chance of a first message in the next 24 hours. **Blend + Choice scored
 Run from the project root. The tested environment is Windows x64, Python
 3.12.2 and the versions pinned in [requirements.txt](requirements.txt).
 The dataset and frozen weights stay outside version control.
-Download [the frozen weights](https://github.com/ncklzotov/avito-recsys-test/releases/download/v1.0.0/contextual_weights.zip) and unpack them at the project root.
-The archive supplies the two model files listed below.
+The primary build requires the separate `contextual_weights.zip` archive.
+Unpack it at the project root to supply the two model files listed below.
+Check [Releases](https://github.com/ncklzotov/avito-recsys-test/releases)
+for separately distributed files. The source checkout alone lacks the weights.
 
 | Required local file | Contents |
 | --- | --- |
@@ -92,12 +94,12 @@ so offline scores overstate the observed external result.
 
 ## Extended predictions
 
-[answer_extra.csv](https://github.com/ncklzotov/avito-recsys-test/releases/download/v1.0.0/answer_extra.csv) uses the submitted
+`answer_extra.csv` uses the submitted
 ranking for the 31,038 primary requests and the Discovery
 cache for the other 508,060. This is a mixed-model export. Only the
 primary subset received the Stepik score above.
 
-The extended file is supplied as a release asset. Rebuilding the mixed
+Rebuilding the mixed
 export with [export_extra.py](export_extra.py) requires a previous Discovery
 prediction cache that is not included here. The primary build is independent
 of that cache. To check the extended file, put it next to the rebuilt

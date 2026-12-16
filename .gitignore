@@ -1,0 +1,12 @@
+materials/
+data/
+outputs/
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pem
+*.parquet
+*.csv
+*.zip
+.ruff_cache/
